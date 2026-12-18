@@ -1,0 +1,2 @@
+ab47b6d3b35ca209a460327105d98d62cb16bf41ccda79817240c75dae58a854 *OrangeFox-R12.0-a52xq-fix.img
+7ce9e639f054e9e3168bc3ce9da0354f19410cf07bf9c4eeab31b40671a329d0 *OrangeFox-R12.0-a52xq-fix.zip
